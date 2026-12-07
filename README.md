@@ -1,5 +1,18 @@
 # Challenge Side-Channels
 
+This project implements a Correlation Side-Channel Analysis (CPA) attack
+to recover the secret 128-bit key of a hardware AES-128 implementation
+(FPGA) from electromagnetic radiation traces (Traces.mat, 2,000 traces of
+10,000 samples) and plaintext/ciphertext pairs (PTI.mat, CTO.mat).  
+
+Using a Hamming distance leakage model targeting the inverse S-Box output
+of the final round (Round 10), the scripts compute Pearson correlation
+coefficients across all 256 key-byte hypotheses to recover the last  round
+key (K10), invert the AES key schedule to retrieve the master key (K0),
+and verify it against the ciphertexts. Includes trace visualization, CPU
+and optional PyTorch GPU-accelerated key recovery, and key verification tools.
+
+
 ## 1. Documentations
 
 * `Challenge_SCA.pdf` : sujet;
