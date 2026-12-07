@@ -1,0 +1,14 @@
+# Environnements virtuels Python
+tp-venv/
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Fichiers IDE / système
+.vscode/
+.idea/
+.DS_Store
