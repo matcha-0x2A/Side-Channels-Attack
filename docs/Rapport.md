@@ -1,9 +1,5 @@
 # Challenge Side-Channels
 
-Mathieu Chambon   
-Enzo Collot
-
-*ISEN Toulon – M1 Cybersécurité*
 
 ----
 
